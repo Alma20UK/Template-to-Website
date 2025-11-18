@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.sqlite
+*.suo
+*.user
+*.vs
+dist/
+build/
+/local.xlsx
+*.xlsx~
+

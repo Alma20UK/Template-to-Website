@@ -1,0 +1,99 @@
+																								
+																									
+/***************************/        
+			
+			TO DO
+
+/***************************/
+
+
+1. COMPANY NAME FORMAT
+
+2. ADDRESS FORMAT
+
+3. !!!!!!!!!!    REMEMBER TO CHANGE THE AREA THEY OPERATE IN    !!!!!!!!!!
+
+
+
+
+/* 
+	TEMPLATE CREATION 
+*/
+
+node index.js "Next Level Construction and Carpentry " "Carpenter" "Barnet" "yes"
+node index.js "Next Level Construction and Carpentry " "Carpenter" "Barnet" "no"
+
+
+/* 
+	REVIEW SCRAPING 
+*/
+
+node review-scraper.js "Next Level Construction and Carpentry " "Carpenter" TrustATrader
+node review-scraper.js "Next Level Construction and Carpentry " "Carpenter" Yell
+node review-scraper.js "Next Level Construction and Carpentry " "Carpenter" Checkatrade
+node review-scraper.js "Next Level Construction and Carpentry " "Carpenter" Facebook
+node review-scraper.js "Next Level Construction and Carpentry " "Carpenter" MyBuilder
+node review-scraper.js "Next Level Construction and Carpentry " "Carpenter" Google
+
+
+Facebook + Google you dont want any with replies.
+
+
+/* 
+	UPLOAD TO IONOS 
+*/
+
+node IONOS-Upload.js "Plumbers" "Pumba Plumbing" <SFTP_HOST> <SFTP_PORT> <SFTP_USERNAME> <SFTP_PASSWORD>
+
+
+/*
+	DELETE FOLDERS OFF IONOS SERVER
+*/
+
+node deleteCompanies.js
+
+
+/*
+	YELL DATA LEADS SCRAPER
+*/
+
+node yell-puppeteer.js "not started" "Removals"
+
+
+/*
+	WEBSITE VALIDATOR
+*/
+
+node URL-validator.js
+
+
+/* 
+	SUBDOMAIN CREATION 
+*/
+
+node create-subdomain.js 80 
+
+
+/*
+	MASTER
+*/
+
+node master.js 80 "yes" "Yell.com"
+
+
+node master.js 77 "no" ""       - WORKS FINE FOR WEBSITES WITHOUT REVIEWS
+node master.js 70 "yes" ""     - WORKS FINE FOR ALL THE VIDEO BASED TEMPLATES
+
+
+/*
+	IONOS SUBDOMAIN DELETION
+*/
+
+node subdomain-deletion.js 12
+
+
+
+
+
+
+

@@ -1,0 +1,19 @@
+
+
+node yell-puppeteer.js "not started" "Dog Walking" 10
+
+
+YELL SCRAPER
+
+1. Get the selectors for the relevant data
+2. See if you can cycle through pages without having to click through each time yourself.
+
+
+
+NOTES TO DAVID
+
+1. No email address possible to grab as you just message through the site.
+2. A lot of them will say they have a website but actually don'y so I could put that in the website column and the sales
+   person would just have to check if it was a legit website.
+3. Some don't have addresses.
+2. I'm using server side code so I'd have to make a UI and host the code on a Google Container (for example).
